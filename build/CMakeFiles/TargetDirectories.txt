@@ -1,0 +1,3 @@
+D:/projects/study/5th semester/C/Lab_1/Lib/build/CMakeFiles/Lab_1.dir
+D:/projects/study/5th semester/C/Lab_1/Lib/build/CMakeFiles/edit_cache.dir
+D:/projects/study/5th semester/C/Lab_1/Lib/build/CMakeFiles/rebuild_cache.dir

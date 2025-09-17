@@ -1,0 +1,8 @@
+[
+{
+  "directory": "D:/projects/study/5th semester/C/Lab_1/Lib/build",
+  "command": "C:\\msys64\\mingw64\\bin\\cc.exe -I\"D:/projects/study/5th semester/C/Lab_1/Lib/include\" -g -std=gnu11 -o CMakeFiles\\Lab_1.dir\\src\\Lab_1.c.obj -c \"D:\\projects\\study\\5th semester\\C\\Lab_1\\Lib\\src\\Lab_1.c\"",
+  "file": "D:\\projects\\study\\5th semester\\C\\Lab_1\\Lib\\src\\Lab_1.c",
+  "output": "CMakeFiles\\Lab_1.dir\\src\\Lab_1.c.obj"
+}
+]
